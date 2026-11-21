@@ -1,7 +1,3 @@
-# Empresa energética en Barcelona: funciones, servicios y soluciones para gestionar la energía
-
-**Short Summary (English):** An energy company in Barcelona plays an important role in helping households, businesses and industrial facilities understand their energy needs, manage consumption and explore suitable energy solutions. This article explains the main functions, services, technologies and factors to consider when evaluating an energy company.
-
 ## Introducción
 
 Una [empresa energética en Barcelona](https://www.oydinternationalbcn.com/) puede desempeñar diferentes funciones relacionadas con la producción, distribución, comercialización, gestión y optimización de la energía. Su actividad puede incluir desde el suministro de electricidad y gas hasta el desarrollo de instalaciones renovables y soluciones para mejorar el consumo energético.
