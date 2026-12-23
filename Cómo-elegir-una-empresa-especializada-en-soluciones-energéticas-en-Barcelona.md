@@ -1,5 +1,3 @@
-# Cómo elegir una empresa especializada en soluciones energéticas en Barcelona
-
 La elección de una empresa especializada en energía requiere analizar algo más que las tarifas eléctricas. Es importante conocer el consumo energético, identificar posibles ineficiencias y valorar qué medidas pueden ayudar a reducir los costes y mejorar el rendimiento de las instalaciones.
 
 Una [**empresa de soluciones energéticas en Barcelona**](https://www.oydinternationalbcn.com/tarifas-de-ultimo-recurso/) puede ayudar a particulares, comunidades de propietarios y empresas a comprender sus necesidades energéticas y encontrar alternativas adaptadas a sus instalaciones, actividad y presupuesto.
